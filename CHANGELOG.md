@@ -1,5 +1,13 @@
 # Changelog
 
+## [v2026.1129.0](https://github.com/komapotter/miruna/compare/v2026.1110.0...v2026.1129.0) - 2026-11-29
+
+### Other Changes
+- actions.lock を導入する by @komapotter in https://github.com/komapotter/miruna/pull/56
+- Bump actions/setup-java from 6.0.0 to 6.3.0 by @dependabot[bot] in https://github.com/komapotter/miruna/pull/60
+- Bump softprops/action-gh-release from 3.0.2 to 3.0.4 by @dependabot[bot] in https://github.com/komapotter/miruna/pull/59
+- Bump Songmu/tagpr from 1.20.2 to 1.22.0 by @dependabot[bot] in https://github.com/komapotter/miruna/pull/58
+
 ## [v2026.1110.0](https://github.com/komapotter/miruna/compare/v2026.1030.0...v2026.1110.0) - 2026-11-10
 
 ### Other Changes
