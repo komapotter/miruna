@@ -14,7 +14,7 @@ workflows:
         - 'actions/setup-java@v6.3.0'
         - 'android-actions/setup-android@v4.0.4'
         - 'softprops/action-gh-release@v3.0.4'
-        - 'songmu/tagpr@v1.20.2'
+        - 'songmu/tagpr@v1.22.0'
         - 'subosito/flutter-action@v2.23.0'
 dependencies:
     'actions/cache@v5':
@@ -42,9 +42,9 @@ dependencies:
         commit: 'sha1-8a0cd651e5b2365bd640854a3fa5dfc70e4875f3'
         owner_id: 2242
         repo_id: 204253808
-    'songmu/tagpr@v1.20.2':
-        ref: 'v1.20.2'
-        commit: 'sha1-242e22916eb775d6e359959fe3ba5c497de4a01a'
+    'songmu/tagpr@v1.22.0':
+        ref: 'v1.22.0'
+        commit: 'sha1-047aec4b6c0ce166f52958b5a97f5a3d927fd65b'
         owner_id: 177122
         repo_id: 524603982
     'subosito/flutter-action@v2.23.0':
