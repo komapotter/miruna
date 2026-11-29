@@ -69,7 +69,7 @@ jobs:
       - run: flutter build apk --release
       - run: mv build/app/outputs/flutter-apk/app-release.apk "build/app/outputs/flutter-apk/${{ needs.tagpr.outputs.tag }}.apk"
 
-      - uses: softprops/action-gh-release@v3.0.2
+      - uses: softprops/action-gh-release@v3.0.4
         with:
           tag_name: ${{ needs.tagpr.outputs.tag }}
           files: build/app/outputs/flutter-apk/${{ needs.tagpr.outputs.tag }}.apk
