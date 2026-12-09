@@ -1,5 +1,10 @@
 # Changelog
 
+## [v2026.1209.0](https://github.com/komapotter/miruna/compare/v2026.1129.0...v2026.1209.0) - 2026-12-09
+
+### Other Changes
+- Bump softprops/action-gh-release from 3.0.4 to 3.0.5 by @dependabot[bot] in https://github.com/komapotter/miruna/pull/62
+
 ## [v2026.1129.0](https://github.com/komapotter/miruna/compare/v2026.1110.0...v2026.1129.0) - 2026-11-29
 
 ### Other Changes
